@@ -1,0 +1,60 @@
+.post-type-wrap {
+    background-color: #333;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    margin-left: 20px; /* Adjust this value to move it to the right */
+}
+
+.post-type-wrap h2 {
+    color: #fff;
+}
+
+.post-type-wrap .inside {
+    background-color: #444;
+    padding: 20px;
+}
+
+.post-type-wrap .submitbox .submit {
+    background-color: #4CAF50;
+    color: #fff;
+    border-color: #4CAF50;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+.post-type-wrap .submitbox .submit:hover {
+    background-color: #45a049;
+    border-color: #45a049;
+}
+.post-type-wrap {
+    background-color: #333;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    margin-left: 200px;
+}
+
+.post-type-wrap h2 {
+    color: #fff;
+}
+
+.post-type-wrap .inside {
+    background-color: #444;
+    padding: 20px;
+}
+
+.post-type-wrap .submitbox .submit {
+    background-color: #4CAF50;
+    color: #fff;
+    border-color: #4CAF50;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+.post-type-wrap .submitbox .submit:hover {
+    background-color: #45a049;
+    border-color: #45a049;
+}
